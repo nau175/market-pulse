@@ -1,0 +1,11 @@
+*// Ignore virtual environment and environment variables //*
+
+venv/
+.env
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+data/
+*.egg-info/
+.pytest_cache/
